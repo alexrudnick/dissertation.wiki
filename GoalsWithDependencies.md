@@ -1,15 +1,4 @@
-  * dissertation proposal
-    * understand proposals and what Mike likes in them
-    * clarifying ideas
-      * being able to answer the [[Heilmeier's Catechism]] questions probably
-      * one-sentence thesis statement, definitely
-    * writing it
-    * talking to everybody (need appointments, want first draft before talking to them)
-      * Mike
-      * John
-      * Markus
-      * Sandra
-      * David
+  * being able to answer the [[Heilmeier's Catechism]] questions probably
   * build out terere
     * train gn language model
       * get a bunch of text
@@ -21,7 +10,7 @@
     * understand how best to do target-language morphology
     * can we call this SAMT? Is that what this is?
   * build out translation site
-    * needs name
+    * ~~needs name~~: [guampa](http://github.com/hltdi/guampa)
     * needs to get built
       * need web design
     * what's the minimal thing we could launch that people would use?
@@ -41,7 +30,21 @@
       * make lexical selections for squoia
     * write paper
   * LREC paper
+    * ~~put in abstract~~
     * can we write an LREC paper about the two websites for Guarani and the resources we're constructing?
     * If not, what gn resources can we put together and present as an LREC paper?
   * dissertation itself
     * propose first.
+
+## done
+  * dissertation proposal
+    * understand proposals and what Mike likes in them
+    * clarifying ideas
+      * one-sentence thesis statement, definitely
+    * writing it
+    * talking to everybody (need appointments, want first draft before talking to them)
+      * Mike
+      * John
+      * Markus
+      * Sandra
+      * David
