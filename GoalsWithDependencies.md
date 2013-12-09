@@ -7,6 +7,11 @@
       * probably stem it all
         * also spelling/orthography normalization (Mike knows how to do this)
       * train language model from it
+      * build a big monolingual gn corpus
+      * learn how to plug a LM into cdec
+      * do sentence segmenting and langid for distinguishing es and gn.
+      * learn how to run Mike's gn morphological analyzer
+      * how do people usually go about writing SCFGs?
     * write grammar rules
       * can we get example rules, or say a starter CFG for Spanish? ...
     * understand how best to do target-language morphology
@@ -27,7 +32,7 @@
   * EACL paper
     * say we want to write an EACL paper about integrating CL-WSD techniques into RBMT systems
     * integrate into squoia
-      * build squoia
+      * ~~build/run squoia~~
       * understand squoia structure
       * make lexical selections for squoia
     * write paper
