@@ -2,6 +2,8 @@
   * build out terere
     * train gn language model
       * get a bunch of text
+        * guarani ñe'e group?
+        * gn wikipedia
       * probably stem it all
         * also spelling/orthography normalization (Mike knows how to do this)
       * train language model from it
@@ -31,10 +33,9 @@
     * write paper
   * LREC paper
     * ~~put in abstract~~
-    * can we write an LREC paper about the two websites for Guarani and the resources we're constructing?
-    * If not, what gn resources can we put together and present as an LREC paper?
+    * hopefully put in full paper
   * dissertation itself
-    * propose first.
+    * ~~propose first.~~
 
 ## done
   * dissertation proposal
