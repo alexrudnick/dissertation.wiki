@@ -1,3 +1,5 @@
+Moving these into [the issue tracker](https://github.com/alexrudnick/dissertation/issues)...
+
   * being able to answer the [[Heilmeier's Catechism]] questions probably
   * build out terere
     * train gn language model
