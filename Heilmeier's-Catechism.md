@@ -18,23 +18,21 @@
     * Currently, SMT systems do not generally use discriminative methods for word
   choice. OK, is that true? Doesn't a log-linear model count as discriminative?
 * What's new in your approach and why do you think it will be successful?
-  * My new approach 
+  * ...
 * Who cares?
   * Broadly, anybody who cares about under-resourced languages and translation
   into them. Anybody who already has an RBMT system but would like to make it
   better.
 * If you're successful, what difference will it make?
-
+  * ...
 * What are the risks and the payoffs?
-    The major risk is that it won't work as well as we suspect and I'll have
+    * The major risk is that it won't work as well as we suspect and I'll have
     spent some time. But even in that case, we'll have learned about what
     doesn't work. The payoffs will be better translations for gn and qu,
     reusable software for future MT systems, and some knowledge about how to
     translate into languages of that shape!
 * How much will it cost?
-    Just my time and effort. And the time and effort of any collaborators and
-    Paraguayans who want 
+    * Just my time and effort. And the time and effort of any collaborators, both developers and Paraguayans who want to help by contribution Guampa translations.
 * How long will it take?
-    From now until September 2014, or possibly later into the fall, should
-    things not work out like we hope.
+    * From now until September 2014, or possibly later into the fall, should things not work out like we hope.
 * What are the midterm and final "exams" to check for success?
