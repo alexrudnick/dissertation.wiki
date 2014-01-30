@@ -7,6 +7,10 @@ http://acl.ldc.upenn.edu/W/W01/W01-1409.pdf
 
 
 
+## WSD with classifiers
+
+### Disambiguating Highly Ambiguous Words (Towell and Voorhees)
+http://aclweb.org/anthology/J/J98/J98-1005.pdf
 
 ## unsupervised clustering: word sense discrimination
 
