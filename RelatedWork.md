@@ -22,3 +22,7 @@ http://acl.ldc.upenn.edu/hlt-naacl2004/conll04/pdf/purandare.pdf
 http://aclweb.org/anthology/J/J98/J98-1004.pdf
 
 ### need to understand this: https://code.google.com/p/word2vec/
+
+
+### useful dictionaries here
+http://www.illa-a.org/wp/
