@@ -39,3 +39,7 @@ http://www.illa-a.org/wp/
 ### Els Lefever and Veronique Hoste
   * ParaSense or How to Use Parallel Corpora for Word Sense Disambiguation
     * http://aclweb.org/anthology//P/P11/P11-2055.pdf
+
+### Francis Tyers
+  * Flexible ﬁnite-state lexical selection for rule-based machine translation
+    * http://www.mt-archive.info/EAMT-2012-Tyers.pdf
