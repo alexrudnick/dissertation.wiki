@@ -2,6 +2,7 @@
     * background for the problem
     * history of CL-WSD
     * Guarani language
+    * maybe Quechua and Amharic languages too!
   * evaluation
     * training and test sets that we'll use
     * why these are sensible
