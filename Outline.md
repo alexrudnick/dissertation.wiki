@@ -25,6 +25,8 @@
   * integration into MT systems
     * SQUOIA
     * Terere: hybrid MT with cdec for es-gn
+      * language models for Guarani
+      * CL-WSD at runtime with cdec in Python
       * getting morphology right
     * MT experiments
   * conclusions
