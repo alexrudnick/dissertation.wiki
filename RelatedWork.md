@@ -18,11 +18,15 @@ http://aclweb.org/anthology/J/J98/J98-1005.pdf
 http://acl.ldc.upenn.edu/hlt-naacl2004/conll04/pdf/purandare.pdf
 
 
+
 ### Automatic Word Sense Discrimination (Schütze)
 http://aclweb.org/anthology/J/J98/J98-1004.pdf
 
 ### need to understand this: https://code.google.com/p/word2vec/
 
+### Mohit Bansal, John DeNero, Dekang Lin
+  * Unsupervised Translation Sense Clustering
+  * http://aclweb.org/anthology/N/N12/N12-1095.pdf
 
 ### useful dictionaries here
 http://www.illa-a.org/wp/
