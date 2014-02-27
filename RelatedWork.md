@@ -26,3 +26,16 @@ http://aclweb.org/anthology/J/J98/J98-1004.pdf
 
 ### useful dictionaries here
 http://www.illa-a.org/wp/
+
+
+## CL-WSD
+
+### Carpuat and Wu
+  * Word Sense Disambiguation vs. Statistical Machine Translation
+    * http://aclweb.org/anthology/P/P05/P05-1048.pdf
+  * Improving Statistical Machine Translation using Word Sense Disambiguation
+    * http://acl.ldc.upenn.edu/D/D07/D07-1007.pdf
+
+### Els Lefever and Veronique Hoste
+  * ParaSense or How to Use Parallel Corpora for Word Sense Disambiguation
+    * http://aclweb.org/anthology//P/P11/P11-2055.pdf
