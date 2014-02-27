@@ -17,6 +17,8 @@
     * classifier stacking
     * CL-WSD experiments
   * sequence models
+    * MEMMs
+    * linear chain CRFs (maybe)
     * CL-WSD experiments
   * all together now: combining different signals
     * CL-WSD experiments
