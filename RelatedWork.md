@@ -6,6 +6,8 @@ Related work, or at least things to cite.
 http://acl.ldc.upenn.edu/W/W01/W01-1409.pdf
 
 
+### Linguistic Core group
+https://sites.google.com/site/linguisticcore/
 
 ## WSD with classifiers
 
