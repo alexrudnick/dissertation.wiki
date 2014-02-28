@@ -7,7 +7,8 @@ http://acl.ldc.upenn.edu/W/W01/W01-1409.pdf
 
 
 ### Linguistic Core group
-https://sites.google.com/site/linguisticcore/
+  * https://sites.google.com/site/linguisticcore/
+  * The morphogen system from Schlinger, Chahuneau and Dyer: https://github.com/eschling/morphogen
 
 ## WSD with classifiers
 
