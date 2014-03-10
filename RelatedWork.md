@@ -5,6 +5,8 @@ Related work, or at least things to cite.
 ### Building a Statistical Machine Translation System from Scratch: How Much Bang for the Buck Can We Expect? (German)
 http://acl.ldc.upenn.edu/W/W01/W01-1409.pdf
 
+### Guarani: A case study in resource development for quick ramp-up MT (Abdelali, Cowie, ... Zacharski)
+They had an elicitation system where they get people to type in translations in an offline application, upload the bitext later...
 
 ### Linguistic Core group
   * https://sites.google.com/site/linguisticcore/
