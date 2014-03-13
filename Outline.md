@@ -1,9 +1,19 @@
-  * introduction
+  * introduction, overview
     * background for the problem
+    * why CL-WSD matters
+    * some good lexical choice examples
+    * thesis statement: CL-WSD is a feasible and practical means for lexical selection in a hybrid MT system for a language pair with relatively modest resources.
+  * background
     * history of CL-WSD
+    * related work
     * Guarani language
     * maybe Quechua and Amharic languages too!
-  * evaluation
+    * research questions
+      * Can we use monolingual evidence from the source language to help with CL-WSD?
+      * Can we use multilingual evidence from the source language with _other_ languages?
+      * Can we use sequence labeling techniques?
+      * Which kinds of MT systems can benefit from CL-WSD?
+  * evaluation (although maybe distribute this into the other chapters)
     * training and test sets that we'll use
     * why these are sensible
   * learning from monolingual data
@@ -12,6 +22,7 @@
     * CL-WSD experiments
   * learning from multilingual data
     * europarl
+    * prepackaged multilingual data: the PPDB
     * other bitext for Spanish
     * joint classification with MRFs
     * classifier stacking
