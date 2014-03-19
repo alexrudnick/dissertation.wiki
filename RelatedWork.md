@@ -52,3 +52,6 @@ http://www.illa-a.org/wp/
 ### Francis Tyers
   * Flexible ﬁnite-state lexical selection for rule-based machine translation
     * http://www.mt-archive.info/EAMT-2012-Tyers.pdf
+
+### possibly relevant: "WSD for n-best reranking and local language modeling in SMT"
+  * http://aclweb.org/anthology//W/W12/W12-4201.pdf
