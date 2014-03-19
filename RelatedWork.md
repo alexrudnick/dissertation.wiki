@@ -55,3 +55,4 @@ http://www.illa-a.org/wp/
 
 ### possibly relevant: "WSD for n-best reranking and local language modeling in SMT"
   * http://aclweb.org/anthology//W/W12/W12-4201.pdf
+  * http://perso.limsi.fr/marianna/
