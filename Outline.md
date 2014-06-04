@@ -41,6 +41,7 @@
       * language models for Guarani
       * CL-WSD at runtime with cdec in Python
       * getting morphology right
+    * Hiitktuu: Mike's new MT system; can we do CL-WSD for that too?
     * MT experiments
   * conclusions
     * we can do it
