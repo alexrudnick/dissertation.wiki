@@ -5,16 +5,16 @@
     * thesis statement: CL-WSD is a feasible and practical means for lexical selection in a hybrid MT system for a language pair with relatively modest resources.
     * Intuition: when translating into a lower-resourced language, our target-language LM cannot do as much work in lexical selection for us, so we need to do more work understanding the source-language text. Hence. WSD.
     * We'll demonstrate this with a number of CL-WSD experiments (showing we can do it), and integrate CL-WSD into a number of MT systems (to show that it helps).
-  * background
-    * history of CL-WSD
-    * related work
-    * Guarani language
-    * maybe Quechua and Amharic languages too!
     * research questions
       * Can we use monolingual evidence from the source language to help with CL-WSD?
       * Can we use multilingual evidence from the source language with _other_ languages?
       * Can we use sequence labeling techniques?
       * Which kinds of MT systems can benefit from CL-WSD?
+  * background
+    * history of CL-WSD
+    * related work
+    * Guarani language
+    * maybe Quechua and Amharic languages too!
   * evaluation (although maybe distribute this into the other chapters)
     * training and test sets that we'll use
     * why these are sensible
