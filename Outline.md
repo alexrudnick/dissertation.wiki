@@ -10,18 +10,29 @@
       * Can we use multilingual evidence from the source language with _other_ languages?
       * Can we use sequence labeling techniques?
       * Which kinds of MT systems can benefit from CL-WSD?
+    * structure of the rest of the dissertation
+       * here's what happens in the subsequent chapters
   * background
     * history of CL-WSD
     * related work
+       * ...
     * Guarani language
     * maybe Quechua and Amharic languages too!
-  * evaluation (although maybe distribute this into the other chapters)
+  * overview of tasks and evaluation
+    * using the Bible: how why
+      * background on using Bible as corpus ...
+    * using Europarl for multilingual evidence
+    * evaluation (although maybe distribute this into the other chapters)
     * training and test sets that we'll use
     * why these are sensible
+    * something Zipfian about most common words being most polysemous.
+      * Test set on 100 most common words.
+      * test set on Bible sentences: sample a bunch of sentences that use those 100 most common words
   * learning from monolingual data
     * unsupervised learning from big corpora
     * extracting features with existing NLP tools
     * CL-WSD experiments
+    * don't get too carried away -- but use word2vec and brown clusters
   * learning from multilingual data
     * europarl
     * prepackaged multilingual data: the PPDB
@@ -41,7 +52,10 @@
       * language models for Guarani
       * CL-WSD at runtime with cdec in Python
       * getting morphology right
-    * Hiitktuu: Mike's new MT system; can we do CL-WSD for that too?
+      * important: don't spend too much time on this, like comparing different SMT styles
+      * training by symmetrization to extract phrases: that's our training set for CL-PSD
+        * maybe this is really important for es-gn -- Spanish phrases often translate to Guarani words.
+    * (future work for somebody) Hiitktuu: Mike's new MT system; can we do CL-WSD for that too?
     * MT experiments
   * conclusions
     * we can do it
