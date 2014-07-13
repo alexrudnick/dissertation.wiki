@@ -14,10 +14,10 @@
        * here's what happens in the subsequent chapters
   * background
     * history of CL-WSD
-    * related work
-       * ...
     * Guarani language
     * maybe Quechua and Amharic languages too!
+  * related work
+      * ...
   * overview of tasks and evaluation
     * using the Bible: how why
       * background on using Bible as corpus ...
