@@ -1,5 +1,13 @@
 Related work, or at least things to cite.
 
+## link dump
+  * http://www.d.umn.edu/~tpederse/Pubs/pedersenk09-demo-final.pdf
+  * http://www.d.umn.edu/~tpederse/Pubs/varada-thesis.pdf
+  * http://www.eecs.yorku.ca/research/techreports/2011/CSE-2011-01.pdf
+  * http://www.lt3.ugent.be/media/uploads/publications/2012/Lefever2012b.pdf
+  * http://www.lt3.ugent.be/media/uploads/publications/2012/Lefever_phd.pdf
+  * http://alt.qcri.org/semeval2014/cdrom/
+
 ## work on MT for low resource situations
 
 ### Building a Statistical Machine Translation System from Scratch: How Much Bang for the Buck Can We Expect? (German)
