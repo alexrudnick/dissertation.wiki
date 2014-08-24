@@ -11,3 +11,13 @@ FOR LANGUAGES WITH SCARCE RESOURCES" (Uni. North Texas, 2009)
 Some of our Bibles, we downloaded from the web. In both cases, we change them into a single standard format, which is used by scripts further down the pipeline.
 
 We end up producing four Bibles suitable for experiments: English, Spanish, Quechua, and Guarani.
+
+## bible chopping: English
+
+Version in USFM format is intentionally public domain, which is rad. Wrote a short script to handle USFM format.
+
+## bible chopping: Guarani
+
+## bible chopping: Spanish
+
+## bible chopping: Quechua
