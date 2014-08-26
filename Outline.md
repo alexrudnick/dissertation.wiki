@@ -17,7 +17,13 @@
     * Guarani language
     * maybe Quechua and Amharic languages too!
   * related work
-      * ...
+      * CL-WSD approaches in vitro
+      * WSD with sequence models
+      * lexical selection in RBMT
+      * CL-WSD for SMT
+      * WSD for lower-resourced languages
+      * SemEval and Senseval
+      * Translation into MRLs
   * overview of tasks and evaluation
     * using the Bible: how why
       * background on using Bible as corpus ...
