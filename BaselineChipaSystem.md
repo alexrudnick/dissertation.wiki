@@ -20,3 +20,10 @@ This will end up as a significant part of the [tasks/evaluation chapter](https:/
   * try a few different context window sizes: definitely at least 2,3,4,5
   * also bag of words over the whole sentence
   * try some dependency features: we can run a parser for both es and en as source languages
+
+
+### some relevant links...
+  * http://scikit-learn.org/stable/modules/feature_selection.html
+  * http://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  * http://scikit-learn.org/stable/modules/feature_selection.html#l1-feature-selection
+  * http://scikit-learn.org/stable/modules/generated/sklearn.svm.LinearSVC.html#sklearn.svm.LinearSVC
