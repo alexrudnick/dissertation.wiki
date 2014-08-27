@@ -24,11 +24,14 @@ Guarani text requires morphological analysis: we want to pick lemmas rather than
 
 For Spanish text, we can try several different Bible translations, all of which are available electronically.
 
-We have the Traducción en Lenguaje Actual (TLA), and the Reina Valeria (1995 edition)...
+We have the Traducción en Lenguaje Actual (TLA), and the Reina Valeria (1995 edition), which were both found on the web.
 
 In either case, we do lowercasing, tokenization and lemmatization on the input text. For lemmatization, we use Mike's morphological analyzer from Paramorfo.
 
 ## bible chopping: Quechua
+
+  * We have a Quechua translation of the Catholic Bible, provided by Rada's group.
+  * We also have a pre-preprocessed version from SQUOIA group.
 
 ## producing bitext
 We just take all the verse numbers that line up and call those matching sentences. Should we do some heuristic to check to see that they're about the same length? Probably. Moses and cdec have something like that, yeah?
