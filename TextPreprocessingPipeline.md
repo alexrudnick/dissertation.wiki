@@ -13,11 +13,24 @@ Some of our Bibles, we downloaded from the web. In both cases, we change them in
 We end up producing four Bibles suitable for experiments: English, Spanish, Quechua, and Guarani.
 
 ## bible chopping: English
-
 Version in USFM format is intentionally public domain, which is rad. Wrote a short script to handle USFM format.
 
 ## bible chopping: Guarani
+Our Guarani text is spidered from the web. We use beautifulsoup to pull out the flat text from the HTML.
+
+Guarani text requires morphological analysis: we want to pick lemmas rather than fully inflected forms.
 
 ## bible chopping: Spanish
 
+For Spanish text, we can try several different Bible translations, all of which are available electronically.
+
+We have the Traducción en Lenguaje Actual (TLA), and the Reina Valeria (1995 edition)...
+
+In either case, we do lowercasing, tokenization and lemmatization on the input text. For lemmatization, we use Mike's morphological analyzer from Paramorfo.
+
 ## bible chopping: Quechua
+
+## producing bitext
+We just take all the verse numbers that line up and call those matching sentences. Should we do some heuristic to check to see that they're about the same length? Probably. Moses and cdec have something like that, yeah?
+
+Note that when working with Bible text, we use verses rather than sentences as the basic unit of text.
