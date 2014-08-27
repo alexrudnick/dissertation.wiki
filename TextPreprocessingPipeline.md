@@ -15,6 +15,8 @@ We end up producing four Bibles suitable for experiments: English, Spanish, Quec
 ## bible chopping: English
 Version in USFM format is intentionally public domain, which is rad. Wrote a short script to handle USFM format.
 
+Lemmatized with NLTK's wordnet lemmatizer.
+
 ## bible chopping: Guarani
 Our Guarani text is spidered from the web. We use beautifulsoup to pull out the flat text from the HTML.
 
