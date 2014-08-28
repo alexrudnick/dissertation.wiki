@@ -48,4 +48,4 @@ Alignment is done with cdec in the default way. From this, we get one-to-many al
 
 From http://www.cdec-decoder.org/guide/fast_align.html
 
-  $ ./word-aligner/fast_align -i corpus.de-en -d -v -o > corpus.de-en.fwd_align
+    $ ~/cdec/word-aligner/fast_align -i corpus.de-en -d -v -o > corpus.de-en.fwd_align
