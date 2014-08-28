@@ -41,3 +41,11 @@ Using MA from Mike's AntiMorfo.
 We just take all the verse numbers that line up and call those matching sentences. Should we do some heuristic to check to see that they're about the same length? Probably. Moses and cdec have something like that, yeah?
 
 Note that when working with Bible text, we use verses rather than sentences as the basic unit of text.
+
+## alignment
+
+Alignment is done with cdec in the default way. From this, we get one-to-many alignments, where each source word is aligned to 0 or more target words.
+
+From http://www.cdec-decoder.org/guide/fast_align.html
+
+  $ ./word-aligner/fast_align -i corpus.de-en -d -v -o > corpus.de-en.fwd_align
