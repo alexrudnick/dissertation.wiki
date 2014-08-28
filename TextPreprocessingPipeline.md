@@ -35,6 +35,8 @@ In either case, we do lowercasing, tokenization and lemmatization on the input t
   * We have a Quechua translation of the Catholic Bible, provided by Rada's group.
   * We also have a pre-preprocessed version from SQUOIA group.
 
+Using MA from Mike's AntiMorfo.
+
 ## producing bitext
 We just take all the verse numbers that line up and call those matching sentences. Should we do some heuristic to check to see that they're about the same length? Probably. Moses and cdec have something like that, yeah?
 
