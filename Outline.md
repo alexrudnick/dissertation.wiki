@@ -49,18 +49,18 @@
     * joint classification with MRFs
     * classifier stacking
     * CL-WSD experiments
-  * sequence models
+  * ~~sequence models~~
     * MEMMs
     * linear chain CRFs (maybe)
     * CL-WSD experiments
-  * all together now: combining different signals
+  * ~~all together now: combining different signals~~
     * CL-WSD experiments
   * integration into MT systems
     * SQUOIA (skip?)
     * Terere: hybrid MT with cdec for es-gn
       * language models for Guarani
       * CL-WSD at runtime with cdec in Python
-      * getting morphology right
+      * ~~getting morphology right~~
       * important: don't spend too much time on this, like comparing different SMT styles
       * training by symmetrization to extract phrases: that's our training set for CL-PSD
         * maybe this is really important for es-gn -- Spanish phrases often translate to Guarani words.
